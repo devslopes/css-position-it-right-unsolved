@@ -1,17 +1,32 @@
 .legal-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   background-color: #e2e2e2;
-  padding: 30px;
+  padding: 40px;
   margin-top: 60px;
   width: 100%;
+  z-index: 1;
 }
 
 .legal-header h1 {
+  position: fixed;
   width: 100%;
   max-width: 900px;
   margin: 0 auto;
 }
 
 main {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 30px 0;
+  width: 100%;
+  background-color: #3b3d4e;
+  margin-top: 100px;
 }
 
 section {
@@ -19,17 +34,21 @@ section {
   gap: 30px;
   position: relative;
   border-bottom: 1px solid grey;
-  padding: 30px;
+  padding: 50px;
   max-width: 900px;
   margin: 0 auto;
   color: white;
 }
 
 .section-label {
+  position: sticky;
+  top: 150px;
+  align-self: flex-start;
   width: 100%;
   background-color: #2b2d3b;
   height: max-content;
   padding: 10px 16px;
+  margin-top: 30px;
 }
 
 .document-content {
@@ -37,6 +56,7 @@ section {
   flex-direction: column;
   gap: 30px;
   max-width: 600px;
+  margin: auto;
 }
 
 .document-content p {
@@ -53,8 +73,12 @@ section {
 }
 
 footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
   display: flex;
   align-items: center;
+  gap: 30px;
   width: 100%;
   background-color: #e2e2e2;
   padding: 0 30px;
